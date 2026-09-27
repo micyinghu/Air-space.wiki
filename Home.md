@@ -1,1 +1,1 @@
-Welcome to the Air-space wiki!
+# [前往维基](主页)
